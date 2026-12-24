@@ -28,7 +28,7 @@ ingredienti:
   - la scorza di 1 limone (per guarnire)
   - prezzemolo tritato e timo q.b. (per guarnire)
 passaggi:
-  - Pulisci gli scampi: elimina testa, intestino, carapace, coda e zampe, e
+  - Pulisci gli scampi eliminando testa, intestino, carapace, coda e zampe, e
     metti da parte tutti gli scarti. Condisci la polpa con olio, sale e pepe.
   - Prepara il fumetto. Tritaci scalogno, carota e sedano e falli rosolare in
     olio con i gambi di prezzemolo per circa 10 minuti. Aggiungi teste e
