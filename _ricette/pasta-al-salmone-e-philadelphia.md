@@ -23,5 +23,5 @@ note: |-
   Va mangiata appena pronta: il giorno dopo la pasta si asciuga e perde la
   cremosità. Se il salmone è già cotto, basta scaldarlo in padella.
 
-  Ricetta presa dal blog [In cucina con Crio](https://blog.giallozafferano.it/incucinaconcrio/pasta-al-salmone-con-philadelphia-facile-veloce/).
+  Ricetta presa dal blog In cucina con Crio.
 ---

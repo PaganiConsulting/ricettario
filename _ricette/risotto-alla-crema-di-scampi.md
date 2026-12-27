@@ -56,5 +56,5 @@ note: |-
   Per una crema ancora più morbida si possono aggiungere 50 g di panna fresca
   agli scampi frullati.
 
-  Ricetta presa da [GialloZafferano](https://ricette.giallozafferano.it/Risotto-alla-crema-di-scampi.html).
+  Ricetta presa da GialloZafferano.
 ---

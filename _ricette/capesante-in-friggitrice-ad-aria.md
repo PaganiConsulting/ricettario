@@ -28,5 +28,5 @@ note: |-
   Si possono usare capesante surgelate al posto di quelle fresche. Si
   conservano in frigorifero fino a 2 giorni.
 
-  Ricetta presa dal blog [Cucino per passione](https://blog.giallozafferano.it/cucinoperpassione/ricetta-capesante-in-friggitrice-ad-aria/).
+  Ricetta presa dal blog Cucino per passione.
 ---

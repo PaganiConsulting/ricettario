@@ -38,5 +38,5 @@ note: |-
   Per un sapore più vicino a quello americano si può usare lo zucchero
   muscovado, ma potrebbe servire correggere la quantità di farina.
 
-  Ricetta presa da [GialloZafferano](https://ricette.giallozafferano.it/Cookies.html).
+  Ricetta presa da GialloZafferano.
 ---

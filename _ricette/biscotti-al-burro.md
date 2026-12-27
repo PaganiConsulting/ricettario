@@ -35,5 +35,5 @@ note: |-
   Senza planetaria si può impastare a mano, lavorando in fretta per non
   scaldare il burro.
 
-  Ricetta presa da [GialloZafferano](https://ricette.giallozafferano.it/Biscotti-al-burro.html).
+  Ricetta presa da GialloZafferano.
 ---
