@@ -34,6 +34,4 @@ note: |-
 
   Senza planetaria si può impastare a mano, lavorando in fretta per non
   scaldare il burro.
-
-  Ricetta presa da GialloZafferano.
 ---
